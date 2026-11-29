@@ -1,0 +1,399 @@
+Title: 
+Official Title: 
+Source: versions - Amendment HA7040
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Amendment No. 37 to HB7001
+Pearson
+Signature of Sponsor
+AMEND S e n ate Bill No. 7001 House Bill No. 7001*
+by deleting all language after the enacting clause and substituting:
+SECTION 1. Tennessee Code Annotated, Title 2, Chapter 16, is amended by adding
+the following as a new section:
+(a) As used in this section:
+(1) "Disability" has the same meaning as is used in the Americans with
+Disabilities Act, 42 U.S.C. § 12102;
+(2) "Election policy or practice" means any qualification to be a voter,
+prerequisite to voting, method of election, or any other law, statute, ordinance,
+resolution, charter or code provision, regulation, rule, policy, practice, procedure,
+standard, or any other action with respect to voting, electoral or jurisdictional
+boundaries, or the administration or schedule of elections;
+(3) "Governing body" means the entity with official authority to make or
+enforce decisions, policies, and laws for a political subdivision;
+(4) "Limited English proficient individuals" or "LEP individuals" means
+individuals who self-report speaking, reading, or understanding the English
+language less than "very well," according to the United States census bureau
+data or data of comparable quality collected by a governmental entity, including
+as self-reported by such persons to a governmental entity;
+(5) "Method of election" means the manner or mechanism by which the
+2026 congressional candidates are elected, and includes any at-large, district-
+HA7040
+019093
+- 1 -
+
+based, proportional, semi-proportional, or other method of election, as well as
+any districting or redistricting plan used to elect congressional candidates;
+(6) "Polling location" means any location designated by county election
+commissions or the state election commission for the casting of ballots, including,
+but not limited to, election day voting sites, ballot drop box locations, and early or
+absentee voting sites;
+(7) "Political subdivision" means any county, municipality, jurisdiction,
+school district, special district, supervisor of elections, board of election, or any
+other governmental entity in which elections are conducted or that administers
+elections, or any staff or agents of such entity;
+(8) "Protected class" means any group of individuals who are members
+of any race, color or language minority, including, but not limited to, a class of
+two (2) or more such groups, and includes individuals who are members of a
+minimum reporting category that has been officially recognized by the United
+States census bureau;
+(9) "Racially polarized voting" means voting in which there is a
+divergence in the candidate preferences, political preferences, or electoral
+choices of members in a protected class, including the combined preferences of
+a protected class comprised of two (2) or more groups of voters, from the
+candidate preferences, political preferences, or electoral choices of members of
+another protected class or set of protected classes;
+(10) "Qualifying school" means a public or private school accredited by a
+U.S. territory or the Commonwealth of Puerto Rico in which the predominant
+classroom language is other than English; and
+(11) "Vote" or "voting" means all action necessary to make a vote
+effective in the 2026 congressional primary, special, or general election,
+including, but not limited to, registration or other action required by law
+- 2 - 019093
+
+prerequisite to voting, casting a ballot by any method permitted by law, including
+any method available as a remedy under this section, and having such ballot
+counted properly and included in the appropriate totals of votes received for
+congressional candidates.
+(b)
+(1) No political subdivision or state agency may implement, impose, or
+enforce any 2026 congressional election policy or practice that results in, is likely
+to result in, or is motivated in whole or in part by the intent to result in, voter
+suppression.
+(2) A violation of subdivision (b)(1) is established if either of the following
+is present:
+(A) A material disparity affecting protected class members in
+voter participation, access to voting opportunities, or the opportunity or
+ability to participate in any stage of the political process, as a result of the
+policy or practice; or
+(B) Based on the totality of circumstances, an impairment of the
+equal opportunity or ability of protected class members to participate in
+any stage of the political process.
+(3) There is no violation under subdivision (b)(2) if the political
+subdivision or state agency demonstrates by clear and convincing evidence that:
+(A) The election policy or practice is necessary to significantly
+further a compelling and particularized governmental interest; and
+(B) There is no reasonable alternative election policy or practice
+that comparably furthers the compelling and particularized governmental
+interest and results in a smaller disparity between protected class
+members and other members of the electorate.
+- 3 - 019093
+
+(4) A violation may also be established through direct or circumstantial
+evidence of intentional discrimination; however, evidence of intentional
+discrimination, including evidence concerning the intent of electors, elected
+officials, or public officials to discriminate against protected class members, is
+never required under subdivision (b)(2).
+(c)
+(1) No political subdivision may employ any method of election that has
+the effect, will likely have the effect, or is motivated in part by the intent, of
+diluting the vote of protected class members in the 2026 congressional election.
+(2) A violation of subdivision (c)(1) is established if:
+(A) Either:
+(i) Elections in the political subdivision exhibit racially
+polarized voting resulting in an impairment of the equal
+opportunity or ability of protected class members to nominate or
+elect congressional candidates of their choice; or
+(ii) Based on the totality of circumstances, the equal
+opportunity or ability of protected class members to nominate or
+elect congressional candidates of their choice is impaired; and
+(B) Another method of election or change to the existing method
+of election exists that could be constitutionally adopted or ordered would
+likely mitigate the impairment.
+(3) A violation may also be established through direct or circumstantial
+evidence of intentional discrimination; however, evidence of intentional
+discrimination, including evidence concerning the intent of electors, elected
+officials, or public officials to discriminate against protected class members, is
+never required under subdivision (c)(2).
+(d)
+- 4 - 019093
+
+(1) To evaluate the totality of circumstances under subsections (b) and
+(c):
+(A) The following factors may be relevant:
+(i) The history of discrimination with respect to the
+protected class at issue;
+(ii) The extent to which members of the relevant protected
+class are disadvantaged or otherwise bear the effects of public or
+private discrimination in areas such as education, employment,
+health, criminal justice, housing, transportation, land use, or
+environmental protection;
+(iii) The use of any election policy or practice that may
+enhance the discriminatory or dilutive effects of the relevant
+congressional election policy, practice, or method of election in the
+political subdivision;
+(iv) The extent to which members of the relevant protected
+class vote or register to vote at lower rates;
+(v) The extent to which members of the relevant protected
+class have historically made campaign contributions at lower
+rates;
+(vi) The extent to which candidates who are members of
+the relevant protected class members have faced hostility or
+barriers with respect to campaigning, getting on the ballot,
+receiving financial support, or receiving any other support for an
+election;
+(vii) The use of overt or subtle racial appeals, whether in
+the course of political campaigns or by government officials,
+- 5 - 019093
+
+including racial appeals made in public discourse or in connection
+with the adoption or maintenance of the election policy or practice;
+(viii) The extent to which the members of the relevant
+protected class have been elected to office;
+(ix) The lack of responsiveness by elected officials to the
+particular needs of members of the relevant protected class or a
+community of members of the relevant protected class;
+(x) Whether the election policy or practice is necessary to
+significantly further a compelling and particularized governmental
+interest;
+(xi) The process that led to the adoption of the election
+policy or practice; and
+(xii) Other factors deemed relevant.
+(B) No set number or combination of factors in subdivision
+(d)(1)(A) must be met to determine that a violation occurred.
+(C) There is no requirement that evidence must affect all
+individuals or groups within a protected class to be relevant.
+(D) For alleged violations pertaining to a particular political
+subdivision, evidence of these factors may be deemed more probative if it
+relates to the political subdivision in which the alleged violation occurred,
+but evidence related to the state or the geographic region in which that
+political subdivision is located may also be probative. The fact that similar
+or worse circumstances may exist in other political subdivisions does not
+reduce the probative value of the evidence relevant to the particular
+political subdivision.
+(2) To determine whether the 2026 congressional elections in the political
+subdivision exhibit racially polarized voting under subdivision (d)(1)(A):
+- 6 - 019093
+
+(A) Racially polarized voting is assessed based on the relevant
+election results, which may include, but are not limited to, elections for
+offices of the political subdivision; elections held in the political
+subdivision for other offices, such as state or federal offices; and other
+electoral choices that bear on the rights and privileges of the protected
+class;
+(B) No set number or combination of elections is required to
+establish the existence of racially polarized voting.
+(C) Evidence of non-polarized voting in elections for offices
+outside the political subdivision does not preclude a finding of racially
+polarized voting based on elections for offices of the political subdivision;
+(D) Non-statistical or non-quantitative evidence does not preclude
+a finding of racially polarized voting based on statistical or quantitative
+evidence;
+(E) Low or high turnout or registration rates among protected
+class members does not preclude a finding of racially polarized voting;
+(F) When assessing the combined candidate preferences,
+political preferences, or electoral choices of a protected class comprised
+of two (2) or more groups of voters, there is no requirement that it be
+statistically shown that each group or subgroup be separately polarized
+from those of other voters; and
+(G) The causes of racially polarized voting are not relevant, and
+the existence of alternative explanations, including partisan explanations,
+does not preclude a finding of racially polarized voting.
+(3) When evaluating whether a violation of this subsection (d) is present:
+(A) The following circumstances are never relevant:
+- 7 - 019093
+
+(i) The absolute number or share of protected class
+members on whom the congressional election policy or practice
+imposes a material burden is small;
+(ii) The degree to which the congressional election policy
+or practice has a long pedigree or was in widespread use at some
+earlier date;
+(iii) The use of an identical or similar congressional
+election policy or practice in other states or political subdivisions;
+or
+(iv) The availability of forms of voting unimpacted by the
+congressional election policy or practice;
+(B) A governmental interest in preventing voter fraud or bolstering
+voter confidence in the integrity of congressional elections is irrelevant
+unless there is substantial evidence that criminal activity by individual
+electors has occurred in the political subdivision in substantial numbers
+and the connection between the election policy or practice and a state
+interest in preventing that type of criminal activity or bolstering voter
+confidence in the integrity of congressional elections is supported by
+substantial evidence;
+(C) Whether protected class members typically elect
+congressional candidates of their choice to the governing body in
+approximate proportion to their total number or share of the population
+may be relevant under subsection (c);
+(D) For the purpose of satisfying subsection (c), it is not
+necessary for the total number or share of protected class members to
+exceed any numerical threshold in any district or in the political
+subdivision as a whole; and
+- 8 - 019093
+
+(E) Upon finding a violation of subdivisions (b)-(d),
+notwithstanding any other law, a court must exercise its equitable powers
+to fashion relief so it completely remedies the dilution or suppression,
+which may include, but is not limited to, altering the method of election
+used by the political subdivision.
+(e)
+(1) The coordinator of elections shall determine every two (2) years
+which political subdivisions meet the demographic threshold for language access
+coverage under subdivision (e)(2) for congressional elections and publish a list of
+covered political subdivisions and the languages for which they are required to
+provide language access on its website, no later than thirty (30) days after
+making such determinations.
+(2) All coverage determinations must be made by the coordinator of
+elections based on data from the United States census bureau data from the
+American community survey or other data of comparable quality collected by a
+public office. To the extent that necessary data is not available, the coordinator
+of elections shall base coverage determinations on estimates derived from
+available data using validated methodologies.
+(3) The coordinator of elections shall give notice directly to each covered
+political subdivision specifying the language or languages for which the
+subdivision is covered, and the corresponding requirements accompanying such
+coverage.
+(4) The secretary of state, in coordination with the coordinator of
+elections, shall promulgate rules to implement this subsection (e). Such rules
+must include, but not be limited to:
+(A) The implementation of language assistance programs by
+political subdivisions that meet certain demographic thresholds for voting-
+- 9 - 019093
+
+eligible limited English proficiency (LEP) individuals, including, but not
+limited to the provision of materials and assistance to allow voters who
+speak a shared language other than English to be effectively informed of
+and participate effectively in voting-connected activities; and
+(B) The creation of a database to collect, archive, and make
+publicly available at no cost an accessible database pertaining to
+elections, voter registration, and ballot access in this state; to foster,
+pursue, and sponsor research on existing laws and regulations; and to
+support and enable the development of best practices in voting and
+congressional elections by leveraging data. The database must contain
+all relevant election and voting data and records from at least the
+previous twelve-year period in an electronic machine-readable format.
+(f)
+(1) No person, whether acting under color of law or otherwise, may
+engage in or attempt to engage in acts of intimidation, deception, or obstruction
+that affect the right of voters to participate in congressional elections.
+(2) A violation of subdivision (f)(1) occurs when:
+(A) A person uses, threatens to use, or attempts to use any force,
+violence, restraint, abduction or duress, or inflicts, threatens to inflict, or
+attempts to inflict any injury, damage, harm, or loss, or in any other
+manner practices or attempts to practice intimidation that causes or will
+reasonably have the effect of causing any person to vote or refrain from
+voting;
+(B) A person recklessly uses or attempts to use any deceptive or
+fraudulent device, contrivance, or communication, regarding the time,
+place, or manner of conducting an election or the qualifications for or
+restrictions on voter eligibility for an election, that impedes, prevents, or
+- 10 - 019093
+
+otherwise interferes with the free exercise of the elective franchise by any
+person, or that causes or will reasonably have the effect of causing any
+person to vote or refrain from voting; or
+(C) A person obstructs, impedes, or otherwise interferes, or
+attempts to obstruct, impede, or otherwise interfere with access to any
+polling location or elections office, or with any voter in any manner that
+causes or would reasonably have the effect of causing any delay in voting
+or the voting process, including the canvassing, certification, and
+tabulation of ballots.
+(3) A person who violates this subsection (f) or who aids in the violation
+of this subsection shall be liable for any damages awarded by the court, including
+nominal damages for any violation and compensatory or punitive damages for
+any willful violation.
+(4) Nothing in this subsection (f), nor in its enforcement may be
+construed to prohibit any activity protected under the United States Constitution.
+(g)
+(1) All political subdivisions must provide advance notice of any new or
+modified congressional election policy or practice to the coordinator of elections
+prior to the implementation of such policy or practice as follows:
+(A) Notice of any changes to government boundaries, method of
+election, or district maps must be given a minimum of sixty (60) days prior
+to their implementation;
+(B) Notice of any changes to the location, dates of availability,
+and hours of availability of polling locations and other election offices that
+provide services to voters must be given fifteen (15) days prior to their
+implementation; and
+- 11 - 019093
+
+(C) Notice of any other new or modified election practice must be
+given a minimum of thirty (30) days prior to their implementation.
+(2) The coordinator of elections shall publish all advance notices
+provided by political subdivisions under subdivision (g)(1) in a centralized,
+publicly accessible location on its website.
+(h) Any provision of state law, regulation, charter, home rule ordinance, or other
+enactment of this state or any political subdivision relating to voting or the right to vote in
+a congressional election must be construed liberally in favor of the factors in
+subdivisions (h)(1)-(3). To the extent courts are afforded discretion on any issue,
+including, but not limited to, questions concerning discovery, procedure, admissibility of
+evidence, or remedies, it is the policy of this state that courts must also exercise that
+discretion, and weigh other equitable discretion, in favor of the following factors:
+(1) Making voting in congressional elections, the fundamental right to
+vote, and the ability to participate in the democratic process more accessible to
+eligible voters;
+(2) Safeguarding and vindicating, to the fullest extent possible by law, the
+voting rights of protected class members, including, but not limited to, equitable
+access to opportunities to register to vote and vote in congressional elections,
+and the equal opportunity to elect candidates of choice; and
+(3) Ensuring protected class members have full access to relief from
+discrimination in voting in congressional elections.
+(i)
+(1) An action to cure a violation of this section as it pertains to a
+congressional election may be brought by any individual or entity aggrieved by a
+violation of this section or by the attorney general.
+(A) An entity aggrieved by a violation of this section includes, but
+is not limited to, any entity:
+- 12 - 019093
+
+(i) Whose membership includes individuals aggrieved by a
+violation of this section; or
+(ii) Whose mission would be frustrated by a violation of
+this section, including but not limited to an entity that would
+expend or divert resources to fulfill its mission as a result of such
+violation or who must expend greater resources or efforts to
+advocate before an elected body that is less responsive to the
+entity or its members due to the alleged violation.
+(B) An entity must not be compelled to disclose the identity of any
+specific member to pursue a claim on behalf of its members.
+(C) This subsection (i) must be construed liberally to confer
+standing as broadly as the constitution of this state permits.
+(D) An action to enforce this section may be brought in circuit or
+chancery court.
+(2) This section provides rights and remedies under state law to enforce
+state constitutional rights or statutory rights relative to congressional elections
+and does not enforce any rights established under the United States constitution
+or federal law. Nothing in this section creates a cause of action under federal
+law. Persuasive use of relevant federal legal standards, precedents, or
+evidentiary frameworks to aid in the interpretation or application of this section
+does not give rise to a federal question, nor may the use of such federal legal
+standards, precedent, or evidentiary frameworks be persuasive
+(3)
+(A) In any action to enforce any provision of this section, a
+prevailing plaintiff party, other than the state or a political subdivision, is
+entitled to recover all reasonable costs and fees from the defendant party.
+- 13 - 019093
+
+Costs and fees include, but are not limited to, attorneys’ fees, expert
+witness fees, and all other litigation or pre-litigation fees and costs.
+(B) A plaintiff prevails in an action when, as a result of a suit or
+notice letter, the defendant party yields some or all of the relief sought in
+the action.
+(C) If the state or political subdivision prevails in an action under
+this section, the court may not award the defendant party any fees or
+costs unless the court finds the action to be frivolous, unreasonable, or
+without foundation.
+(j) To the extent any provision of this section, including any legal standard,
+requirement, or any part thereof, may be construed or applied in a manner that is
+unconstitutional or otherwise invalid, such provision must be construed or applied in the
+manner that preserves its validity and is most consistent with the purposes set forth in
+subsection (h).
+SECTION 2. If any provision of this act or its application to any person or circumstance
+is held invalid, then the invalidity does not affect other provisions or applications of the act that
+can be given effect without the invalid provision or application, and to that end, the provisions of
+this act are severable.
+SECTION 3. This act takes effect upon becoming a law, the public welfare requiring it.
+- 14 - 019093

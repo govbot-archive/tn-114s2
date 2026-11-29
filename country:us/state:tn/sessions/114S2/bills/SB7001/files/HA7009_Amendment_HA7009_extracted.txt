@@ -1,0 +1,27 @@
+Title: 
+Official Title: 
+Source: versions - Amendment HA7009
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Amendment No. 7 to HB7001
+Powell
+Signature of Sponsor
+AMEND S e n ate Bill No. 7001 House Bill No. 7001*
+by deleting § 2-16-207 in Section 1 and substituting:
+2-16-207. General Assembly to adopt written findings.
+Prior to the final passage of any congressional redistricting plan by the general
+assembly pursuant to this part, the general assembly must adopt a joint resolution that
+identifies:
+(1) The legal basis for enactment of the plan;
+(2) The necessity for any revisions to districts between apportionments;
+and
+(3) The impact the proposed plan will have on minority voting strength
+and communities of interest.
+2-16-208. Repeal of part.
+This part is repealed December 31, 2026.
+HA7009
+019175
+- 1 -

@@ -1,0 +1,33 @@
+Title: 
+Official Title: 
+Source: versions - Amendment HA7013
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Amendment No. 11 to HB7001
+Powell
+Signature of Sponsor
+AMEND S e n ate Bill No. 7001 House Bill No. 7001*
+by adding the following section immediately preceding the effective date section and
+renumbering the effective date section accordingly:
+SECTION __. Tennessee Code Annotated, Title 2, Chapter 1, is amended by adding
+the following new section:
+(a) There is created an advisory congressional redistricting commission
+consisting of:
+(1) Two (2) members appointed by the speaker of the house of
+representatives;
+(2) Two (2) members appointed by the speaker of the senate;
+(3) Two (2) members appointed by the minority leader of the house of
+representatives; and
+(4) Two (2) members appointed by the minority leader of the senate.
+(b) The commission shall:
+(1) Conduct public hearings;
+(2) Accept public comment;
+(3) Evaluate proposed congressional district plans for the 2026
+congressional elections; and
+(4) Issue nonbinding recommendations to the general assembly.
+HA7013
+019182
+- 1 -

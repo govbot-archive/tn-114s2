@@ -211,6 +211,7 @@
     "division_id": "ocd-division/country:us/state:tn"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-29T16:34:40Z"
+    "logs_latest_update": "2026-11-29T16:34:40Z",
+    "text_extraction_latest_update": "2026-11-29T16:35:50.401731Z"
   }
 }

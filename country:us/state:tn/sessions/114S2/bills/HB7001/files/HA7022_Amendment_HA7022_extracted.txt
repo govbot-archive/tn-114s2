@@ -1,0 +1,23 @@
+Title: 
+Official Title: 
+Source: versions - Amendment HA7022
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Amendment No. 19 to HB7001
+Johnson
+Signature of Sponsor
+AMEND S e n ate Bill No. 7001 House Bill No. 7001*
+by deleting SECTION 2 and substituting instead the following:
+SECTION 2. Tennessee Code Annotated, Section 2-13-209, is amended by designating
+the existing language as subsection (a) and adding the following as new subsections:
+(b) This section does not apply to the 2026 primary election for the office of
+United States representative.
+(c) The general assembly shall publicly release demographic and election data
+utilized in preparation of a congressional redistricting plan enacted between
+apportionments for the 2026 congressional election.
+HA7022
+019194
+- 1 -

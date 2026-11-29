@@ -1,0 +1,25 @@
+Title: 
+Official Title: 
+Source: versions - Amendment HA7006
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Amendment No. 4 to HB7001
+Johnson
+Signature of Sponsor
+AMEND S e n ate Bill No. 7001 House Bill No. 7001*
+by designating the language in § 2-16-202 of Section 1 as subsection (a) and adding the
+following as a new subsection (b) in the section:
+(b) If the general assembly proposes a revision by law the composition of one
+(1) or more congressional districts as described in subsection (a), then the general
+assembly shall make the following publicly available in electronic form for not less than
+seven (7) days prior to final passage of the proposed congressional redistricting plan:
+(1) The proposed congressional redistricting plan;
+(2) The district shapefiles;
+(3) The demographic data utilized in preparation of the plan; and
+(4) The written findings adopted in support of the plan.
+HA7006
+019170
+- 1 -

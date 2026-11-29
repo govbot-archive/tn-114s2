@@ -1,0 +1,24 @@
+Title: 
+Official Title: 
+Source: versions - Amendment HA7035
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Amendment No. 32 to HB7001
+Johnson
+Signature of Sponsor
+AMEND S e n ate Bill No. 7001 House Bill No. 7001*
+by inserting the following new section immediately preceding the last section and renumbering
+the subsequent section accordingly:
+SECTION __. Tennessee Code Annotated, Section 2-16-102, is amended by
+designating the existing language as subsection (a) and adding the following as a new
+subsection (b):
+(b) Prior to the implementation of any congressional redistricting plan enacted
+between apportionments for the 2026 congressional elections, the coordinator of
+elections shall certify that county election commissions have sufficient time and
+resources to implement the plan in an orderly and accurate manner.
+HA7035
+019265
+- 1 -
