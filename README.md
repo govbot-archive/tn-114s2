@@ -18,7 +18,8 @@ commits until the repo is locked read-only.
 | Where this data came from | [PROVENANCE.md](PROVENANCE.md) |
 
 ## Known gaps
-- None known.
+- 18 documents the bills only link to (fiscal notes and fiscal memos, on 14 bills) aren't saved, so their text isn't here. The links are in each bill's `metadata.json` (`documents`).
+- The 31 pages the roll calls were read from are linked (each vote's `sources`), not saved.
 
 ## Layout
 `country:us/state:tn/sessions/114S2/bills/{bill id}/`
